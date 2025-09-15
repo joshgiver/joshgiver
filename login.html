@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section,
+        div {
+            /* border: 1px solid black; */
+        }
+
+        .sectiontwo {
+            max-width: 60%;
+            margin: auto;
+        }
+
+        .sectionone {
+            max-width: 80%;
+            margin: auto;
+        }
+
+
+        .main {
+            /* display: flex; */
+            gap: 80px;
+            display: flex;
+        }
+
+        .main31 {
+            /* text-align: center; */
+            padding-left: 10%;
+        }
+
+
+
+        .body img {
+            height: 60vh;
+        }
+
+        .text {
+            max-width: 50%;
+            line-height: 25px;
+            padding: 10px;
+            justify-content: space-between;
+        }
+
+        .text1 {
+            max-width: 80%;
+            text-align: center;
+            justify-content: center;
+            /* border: 1px solid #333; */
+            line-height: 1.6;
+            padding: 10%;
+            color: #555;
+            /* text-wrap: 10%; */
+            /* font-family: Helvetica Arial Lucida sans-serif; */
+            /* font-family: "Helvetica Neue", Arial, sans-serif; */
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        }
+
+        .text31 {
+            display: flex;
+            max-width: 80%;
+            text-align: center;
+            justify-content: center;
+            /* padding: auto; */
+            margin: auto;
+            /* color: #555; */
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            /* font-family: Georgia, "Times New Roman", Times, serif; */
+            /* font-family: "Helvetica Neue", Arial, sans-serif; */
+
+
+        }
+
+        .text3 {
+            /* display: flex; */
+            max-width: 90%;
+            color: #555;
+            /* font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; */
+            /* font-family: Georgia, "Times New Roman", Times, serif; */
+            /* font-family: "Helvetica Neue", Arial, sans-serif; */
+
+
+        }
+
+
+        .img1 {
+            /* object-fit: cover; */
+            max-width: 160%;
+            height: 90%;
+        }
+
+        .img {
+            /* max-width: 160; */
+            display: flex;
+            gap: 10%;
+            background-color: white;
+            max-width: 100%;
+        }
+
+        .img2 {
+            max-width: 80%;
+            box-shadow: 2px 4px 10px black;
+            display: flex;
+            margin: auto;
+            margin-top: 5%;
+            border-radius: 5;
+        }
+
+        .img3 {
+            max-width: 80%;
+            box-shadow: 2px 4px 10px rgb(138, 138, 138);
+            display: flex;
+            margin: auto;
+            margin-top: 5%;
+            border-radius: 5;
+        }
+
+        .imgdiv {
+            background-color: rgb(255, 255, 255);
+            max-width: 50%;
+            box-shadow: 2px 4px 10px rgb(138, 138, 138);
+            text-align: center;
+            justify-content: center;
+
+        }
+
+        .video {
+            height: 20%;
+        }
+
+        video {
+            max-width: 100%;
+            height: 20%;
+        }
+
+        .h11 {
+            color: #030B5E;
+            font-size: 40px;
+            font-style: normal;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .h2 {
+            color: #555;
+            font-size: 40px;
+            font-style: normal;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .blue {
+            /* background: linear-gradient(150deg, #160586 26%, rgb(48, 19, 211) 100%); */
+            /* background: linear-gradient(150deg  RGB(102, 102, 102)); */
+            max-width: 100%;
+            height: 400px;
+            background-color: #080d3a;
+        }
+
+        .bluetext {
+            /* text-align: center; */
+            /* margin-bottom: 60px ; */
+            padding-bottom: 100px;
+            /* height: 100vh; */
+            position: absolute;
+            left: 30%;
+            bottom: 20%;
+            /* justify-content: center; */
+            /* max-width: 100%; */
+            /* height: 0px; */
+
+        }
+
+        .bluetext h1 {
+            color: white;
+            font-size: 40px;
+            font-style: normal;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* .bluetext first-button {
+            background-color: white;
+            color: blue;
+            padding: 15px 25px;
+            font-size: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            max-width: 20%;
+        } */
+        .bluebutton1 {
+            width: 150px;
+            height: 50px;
+            border-radius: 20px;
+            color: white;
+            background-color: #160586;
+            position: absolute;
+            /* box-shadow: none; */
+            border: thin solid #080d3a;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 90px;
+        }
+        .bluebutton2 {
+            width: 200px;
+            height: 50px;
+            border-radius: 20px;
+            color: #ffffff;
+            background-color:#160586;
+            position: absolute;
+            left: 300px;
+            /* box-shadow: none; */
+            border: thin solid #080d3a;
+        }
+
+
+
+
+        @media (0px <=width <=768px) {
+            .main {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .body img {
+                max-width: 100%;
+                height: 20vh;
+            }
+
+            .sectiontwo {
+                max-width: 80%;
+            }
+
+            .text {
+                max-width: 100%;
+            }
+
+
+            .video {
+                max-width: 100%;
+
+            }
+
+            .img1 {
+                max-width: 100%;
+            }
+
+            .img {
+                display: block;
+                flex-direction: column;
+            }
+
+            .imgdiv {
+                max-width: 100%;
+            }
+
+            .text31 {
+                display: block;
+            }
+            .bluebutton2 {
+                position: relative;
+                left: -90px;
+                top: 80px;
+                display: block;
+                /* right: 100px; */
+                max-width: 50%;
+            }
+            .blue{
+                max-width: 100%;
+                overflow: hidden;
+            }
+            .h1class{
+                display: flex;
+                justify-content: center;
+            }
+
+
+
+        }
+
+        @media (780px <=width <=990px) {
+            .main {
+                display: flex;
+                /* flex-direction: column; */
+                /* max-width: 90%; */
+            }
+
+            .body img {
+                max-width: 100%;
+                height: 20vh;
+            }
+
+            .sectiontwo {
+                max-width: 80%;
+            }
+
+            .text {
+                max-width: 40%;
+            }
+
+
+            .video {
+                max-width: 100%;
+
+            }
+
+            .img1 {
+                max-width: 100%;
+                height: 50%;
+            }
+
+            .img {}
+
+        }
+    </style>
+</head>
+
+<body>
+    <section class="section">
+        <section>
+            <div class="video">
+                <video src="./img/sqi-web-video-1.webm" autoplay muted loop></video>
+            </div>
+        </section>
+        <br><br>
+        <section class="sectiontwo">
+            <div class="h1">
+                <h1 class="h11">Earn a Degree + Experience</h1>
+            </div>
+            <br><br>
+            <div class="main">
+                <div class="text">
+                    <p>
+                        Earn your National Innovative Diploma (NID) in ICT and launch or advance your career with
+                        the
+                        in-demand skills to succeed in several high-growth industries. As a student in the program,
+                        you
+                        will achieve proficiency and real-life practical experience in your course of choice.
+                        <br> <br>
+                        <hr> <br>
+
+                        The National Innovation Diploma (NID) offered at SQI College of ICT is an approved academic
+                        program of National Board for Technical Education (NBTE) an important organ under the
+                        Nigerian
+                        Federal Ministry of Education. The National Innovation Diploma programme provides access to
+                        Technical and Vocational education in Nigeria.
+                    </p>
+                    <button class="butten">
+                        Admission Requirements
+                    </button>
+                </div>
+
+                <div>
+                    <img class="img1" src="https://edu.sqi.ng/wp-content/uploads/2023/04/sqi-graduate.jpg" alt="">
+                </div>
+
+            </div>
+        </section>
+        <section class="sectionone">
+            <div>
+                <div class="main1">
+                    <h1 class="h11">Our Accredited Programs</h1>
+                </div>
+                <div>
+                    <div class="text1">
+                        <p>Our courses are broad and deep – giving you the skills to create future technology.
+                            <br><br>
+
+                            When students complete their academic studies, they are awarded the National Innovation
+                            Diploma
+                            which is equivalent to and conforms with the standard National Diploma certificates awarded
+                            in
+                            polytechnics and mono-technics in Nigeria.
+                        </p>
+                    </div>
+                    <div class="img">
+                        <div class="imgdiv">
+                            <img class="img2" src="https://edu.sqi.ng/wp-content/uploads/2023/05/software-developer.jpg"
+                                alt="">
+                            <h1>DEPARTMENT OF COMPUTER AND SOFTWARE ENGINEERING.</h1>
+                            <p class="text1">Web Application Development Option, Native Application Development Option,
+                                Cyber Security Option, Data Science/Analysis Option, Artificial Intelligence</p>
+                        </div>
+                        <div class="imgdiv">
+                            <img class="img3" src="https://edu.sqi.ng/wp-content/uploads/2023/05/hardware-engineer.jpg"
+                                alt="">
+                            <h1>DEPARTMENT OF COMPUTER AND HARDWARE <br> ENGINEERING</h1>
+                            <p class="text1">Robotics Engineering Option, Computer Hardware Engineering Option, Network
+                                Security Systems Option, Cloud/Server Administration Option, Internet of Things Option
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div>
+                <div class="main31">
+                    <h3>Why study at sqi</h3>
+                    <h1 class="h2">SQI Advantage</h1>
+                </div>
+                <div class="text31">
+                    <div>
+                        <h3>Facilities and Lecturers</h3>
+                        <p class="text3">World class facilities, seasoned lecturers and certified instructors</p>
+                    </div>
+                    <div>
+                        <h3>Acquire a tech skill</h3>
+                        <p class="text3">Acquire in-demand professional skills and certificate alongside your Diploma
+                            program</p>
+                    </div>
+                    <div>
+                        <h3>Job Opportunity</h3>
+                        <p class="text3">78.5% of our students found secure employment within three months of
+                            graduation. Students leave from learning to getting job roles</p>
+                    </div>
+                </div>
+                <div class="text31">
+                    <div>
+                        <h3>Conducive learning space</h3>
+                        <p class="text3">Enjoy uninterrupted learning and practical experience at our campuses.</p>
+                    </div>
+                    <div>
+                        <h3>Learn the smarter and faster way</h3>
+                        <p class="text3">Build real world projects that greatly enhance your portfolio and gives you a
+                            competitive
+                            edge.</p>
+                    </div>
+                    <div>
+                        <h3>Purely practical</h3>
+                        <p class="text3">This course is practical, Hands-on learning. Practice and apply knowledge
+                            faster with real-world projects you can show off.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section style="position: relative;" class="blue">
+            <div class="bluetext">
+                <div class="h1class">
+                    <h1>Begin your application process</h1>
+                </div>
+                <div class="buttons">
+                    <div>
+                        <button class="bluebutton1">Start Application</button>
+                    </div>
+                    <div>
+                        <button class=" bluebutton2">Admission Requirements</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div>
+                <div>
+                    <h1>Frequently Asked Questions</h1>
+
+                </div>
+                <div>
+                    <div>
+                        <div>
+
+                            <aside>
+                                <details>
+                                    <summary>
+                                        What is NID?
+                                    </summary>
+                                    <p>Lorem ipsum dolor <time datetime="-08:00"> sit amet consectetur adipisicing
+                                            elit.</time> Dolorem, exercitationem.</p>
+                                </details>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+</body>
+
+</html>
